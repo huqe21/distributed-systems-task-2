@@ -1,0 +1,11 @@
+{
+    "name": "Poker Hand Evaluator",
+    "short_name": "Poker",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Texas Hold'em Poker Hand Evaluator",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
